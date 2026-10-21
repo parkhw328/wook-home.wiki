@@ -1,0 +1,7 @@
+**StackQueue Office 도움말**
+
+- [설치·설정·문제 해결](https://github.com/parkhw328/wook-home/wiki/Home)
+- [빠른 사무실 사용 안내](https://github.com/parkhw328/wook-home/wiki/OfficeGuide)
+- [화면 사용법](https://github.com/parkhw328/wook-home/wiki/UI)
+- [기존 Codex 연결](https://github.com/parkhw328/wook-home/wiki/CLI)
+- [프로젝트 저장소](https://github.com/parkhw328/wook-home)
