@@ -1,6 +1,8 @@
 # CLI와 AI 웹 탭 감지
 
-사무실의 **감지된 CLI · 웹 탭**에서 로컬 CLI와 브라우저에서 열린 AI 탭을 함께 확인합니다. 종류·공급자 필터를 사용할 수 있습니다.
+사무실의 **연결 관리 → 감지** 탭에서 로컬 CLI와 브라우저에서 열린 AI 탭을 함께 확인합니다. 종류·공급자 필터를 사용할 수 있습니다. 같은 패널의 **연결 점검** 탭으로 전환하면 대상별 진단 결과가 표시됩니다. 탭을 바꿔도 필터와 감지 갱신은 유지됩니다.
+
+탭에 키보드 초점을 두고 좌우 방향키 또는 Home·End로 전환할 수 있습니다.
 
 ## 표시되는 대상
 
@@ -12,7 +14,7 @@
 
 식별 가능한 대화 주소는 **대화 탭**, 홈페이지·새 채팅·로그인·기타 화면은 **서비스·새 대화 화면**으로 표시합니다. 같은 대화를 여러 탭에서 열면 한 항목과 탭 수로 묶습니다. 다른 브라우저 프로필은 별도 연결로 표시합니다. 서로 다른 계정이나 CLI·웹이 같은 세션이라고 추정하지 않습니다.
 
-**탭 열림**은 로그인 성공·답변 생성·업무 완료를 의미하지 않습니다. 웹 감지는 대화 읽기나 메시지 전송 기능을 제공하지 않습니다. 현재 Codex 지시는 기존 [CLI 연결](https://github.com/parkhw328/wook-home/wiki/CLI)에서 지원 범위를 확인하세요.
+**탭 열림**은 로그인 성공·답변 생성·업무 완료를 의미하지 않습니다. 웹 감지는 대화 읽기나 메시지 전송 기능을 제공하지 않습니다. 현재 Codex 지시는 기존 [CLI 연결](CLI.md)에서 지원 범위를 확인하세요.
 
 ## Chrome 확장프로그램 연결
 
@@ -21,7 +23,7 @@
 1. 로컬 사무실을 실행합니다. 기본 주소는 `http://localhost:8080`입니다.
 2. Chrome에서 `chrome://extensions`를 열고 **개발자 모드**를 켭니다.
 3. **압축해제된 확장 프로그램을 로드합니다**에서 저장소의 `extensions/browser-observer` 폴더를 선택합니다.
-4. 사무실 페이지를 새로고침합니다. **감지된 CLI · 웹 탭 → 웹 탭 감지 켜기**를 누릅니다.
+4. 사무실 페이지를 새로고침합니다. **연결 관리 → 감지 → 웹 탭 감지 켜기**를 누릅니다.
 5. 지원 사이트를 열고 **감지 새로고침**을 누릅니다. 이후 사무실 페이지가 열려 있는 동안 약 15초마다 갱신합니다. 백그라운드 탭은 브라우저 정책에 따라 늦어질 수 있습니다.
 
 기본 전달 대상은 로컬 8080 포트입니다. 다른 포트를 쓰면 확장프로그램 아이콘을 눌러 **사무실 주소**를 변경하세요. 설정한 포트의 localhost·127.0.0.1만 허용하며 다른 로컬 서비스로는 전달하지 않습니다.
@@ -38,7 +40,7 @@
 npm run bridge:codex -- --workspace .
 ```
 
-지시 전송이 필요하면 `--allow-commands`를 추가합니다. 웹 감지를 켜도 CLI 명령 권한은 바뀌지 않습니다. CLI 설정과 지원 플랫폼은 [CLI 안내](https://github.com/parkhw328/wook-home/wiki/CLI)를 따릅니다.
+지시 전송이 필요하면 `--allow-commands`를 추가합니다. 웹 감지를 켜도 CLI 명령 권한은 바뀌지 않습니다. CLI 설정과 지원 플랫폼은 [CLI 안내](CLI.md)를 따릅니다.
 
 ## 연결 끊기와 문제 해결
 
@@ -58,4 +60,4 @@ npm run bridge:codex -- --workspace .
 
 설계 근거: [Chrome 탭 API와 사이트 권한](https://developer.chrome.com/docs/extensions/reference/api/tabs), [로컬 페이지 콘텐츠 스크립트](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts).
 
-[공급자 안내](https://github.com/parkhw328/wook-home/wiki/Providers) · [전체 연결 점검](https://github.com/parkhw328/wook-home/wiki/Connections) · [사무실 사용법](https://github.com/parkhw328/wook-home/wiki/UI)
+[공급자 안내](Providers.md) · [전체 연결 점검](Connections.md) · [사무실 사용법](UI.md)
