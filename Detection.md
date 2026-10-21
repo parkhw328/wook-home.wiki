@@ -1,6 +1,8 @@
 # CLI와 AI 웹 탭 감지
 
-사무실의 **연결 관리 → 감지** 탭에서 로컬 CLI와 브라우저에서 열린 AI 탭을 함께 확인합니다. 종류·공급자 필터를 사용할 수 있습니다. 같은 패널의 **연결 점검** 탭으로 전환하면 대상별 진단 결과가 표시됩니다. 탭을 바꿔도 필터와 감지 갱신은 유지됩니다.
+사무실의 **직원 · 연결 관리 → 연결 관리 → 감지** 탭에서 로컬 CLI와 브라우저에서 열린 AI 탭을 함께 확인합니다. 종류·공급자 필터를 사용할 수 있습니다. 같은 패널의 **연결 점검** 탭으로 전환하면 대상별 진단 결과가 표시됩니다. 탭을 바꿔도 필터와 감지 갱신은 유지됩니다.
+
+항목의 **직원 등록·연결**에서 새 직원을 만들거나 같은 공급자의 기존 직원에 연결하세요. 등록된 항목은 직원 보기로 바뀝니다. 웹은 관찰 전용이며 실제 지시 가능 여부는 연결 방식에 따릅니다. [직원 등록·재연결 안내](https://github.com/parkhw328/wook-home/wiki/Staff)를 참고하세요.
 
 탭에 키보드 초점을 두고 좌우 방향키 또는 Home·End로 전환할 수 있습니다.
 
@@ -14,7 +16,7 @@
 
 식별 가능한 대화 주소는 **대화 탭**, 홈페이지·새 채팅·로그인·기타 화면은 **서비스·새 대화 화면**으로 표시합니다. 같은 대화를 여러 탭에서 열면 한 항목과 탭 수로 묶습니다. 다른 브라우저 프로필은 별도 연결로 표시합니다. 서로 다른 계정이나 CLI·웹이 같은 세션이라고 추정하지 않습니다.
 
-**탭 열림**은 로그인 성공·답변 생성·업무 완료를 의미하지 않습니다. 웹 감지는 대화 읽기나 메시지 전송 기능을 제공하지 않습니다. 현재 Codex 지시는 기존 [CLI 연결](CLI.md)에서 지원 범위를 확인하세요.
+**탭 열림**은 로그인 성공·답변 생성·업무 완료를 의미하지 않습니다. 웹 감지는 대화 읽기나 메시지 전송 기능을 제공하지 않습니다. 현재 Codex 지시는 기존 [CLI 연결](https://github.com/parkhw328/wook-home/wiki/CLI)에서 지원 범위를 확인하세요.
 
 ## Chrome 확장프로그램 연결
 
@@ -40,7 +42,7 @@
 npm run bridge:codex -- --workspace .
 ```
 
-지시 전송이 필요하면 `--allow-commands`를 추가합니다. 웹 감지를 켜도 CLI 명령 권한은 바뀌지 않습니다. CLI 설정과 지원 플랫폼은 [CLI 안내](CLI.md)를 따릅니다.
+지시 전송이 필요하면 `--allow-commands`를 추가합니다. 웹 감지를 켜도 CLI 명령 권한은 바뀌지 않습니다. CLI 설정과 지원 플랫폼은 [CLI 안내](https://github.com/parkhw328/wook-home/wiki/CLI)를 따릅니다.
 
 ## 연결 끊기와 문제 해결
 
@@ -60,4 +62,4 @@ npm run bridge:codex -- --workspace .
 
 설계 근거: [Chrome 탭 API와 사이트 권한](https://developer.chrome.com/docs/extensions/reference/api/tabs), [로컬 페이지 콘텐츠 스크립트](https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts).
 
-[공급자 안내](Providers.md) · [전체 연결 점검](Connections.md) · [사무실 사용법](UI.md)
+[공급자 안내](https://github.com/parkhw328/wook-home/wiki/Providers) · [전체 연결 점검](https://github.com/parkhw328/wook-home/wiki/Connections) · [사무실 사용법](https://github.com/parkhw328/wook-home/wiki/UI)
