@@ -6,6 +6,7 @@
 - [기존 Codex 연결](https://github.com/parkhw328/wook-home/wiki/CLI)
 - [CLI · 웹 탭 감지](https://github.com/parkhw328/wook-home/wiki/Detection)
 - [CLI·웹 직원 등록](https://github.com/parkhw328/wook-home/wiki/Staff)
+- [협업 회의·질문 발표](https://github.com/parkhw328/wook-home/wiki/Activity)
 - [전체 연결 점검](https://github.com/parkhw328/wook-home/wiki/Connections)
 - [공급자 접속·연결 준비](https://github.com/parkhw328/wook-home/wiki/Providers)
 - [프로젝트 저장소](https://github.com/parkhw328/wook-home)
