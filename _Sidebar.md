@@ -5,6 +5,7 @@
 - [빠른 사무실 사용 안내](https://github.com/parkhw328/wook-home/wiki/OfficeGuide)
 - [화면 사용법](https://github.com/parkhw328/wook-home/wiki/UI)
 - [기존 Codex 연결](https://github.com/parkhw328/wook-home/wiki/CLI)
+- [직원 모델·추론 강도·작업 지시](https://github.com/parkhw328/wook-home/wiki/Models)
 - [CLI·웹 자료 검색과 대화 모달](https://github.com/parkhw328/wook-home/wiki/Search)
 - [CLI · 웹 탭 감지](https://github.com/parkhw328/wook-home/wiki/Detection)
 - [CLI·웹 직원 등록](https://github.com/parkhw328/wook-home/wiki/Staff)
