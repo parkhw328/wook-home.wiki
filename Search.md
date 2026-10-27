@@ -6,7 +6,7 @@ CLI 목록·직원 캐릭터·방 안의 CLI 세션을 클릭하면 **대화기�
 
 ## CLI 기록 연결
 
-**자료 검색 → CLI 검색 보관 설정** 또는 왼쪽 **연결 설정**에서 **CLI 대화 검색 보관**을 켜고 저장하세요. 연결기 실행 대기라면 화면의 명령을 서버 PC의 저장소 터미널에서 실행합니다. [처음 연결과 업데이트](https://github.com/parkhw328/wook-home/wiki/CLI)를 참고하세요.
+**자료 검색 → CLI 검색 보관 설정** 또는 왼쪽 **연결 설정**에서 **CLI 대화 검색 보관**을 켜고 저장하세요. 연결기 실행 대기라면 화면의 명령을 서버 PC의 저장소 터미널에서 실행합니다. [처음 연결과 업데이트](CLI.md)를 참고하세요.
 
 - **공개 대화 읽기**: 최근 Codex 메시지를 모달에서 읽는 별도 선택입니다.
 - **CLI 대화 검색 보관**: 선택 프로젝트의 Codex·Claude Code·Gemini 저장 기록을 약 30초마다 검색용으로 읽습니다. 오래된 기록과 Codex의 archived_sessions도 찾으며 원래 로그는 수정하지 않습니다.
@@ -20,7 +20,7 @@ Codex는 `CODEX_HOME` 또는 기본 `.codex`, Claude Code는 `CLAUDE_CONFIG_DIR`
 
 ## 웹 대화 선택
 
-1. [감지 확장프로그램](https://github.com/parkhw328/wook-home/wiki/Detection)을 설치합니다. 저장소를 업데이트했다면 버전 번호가 같아도 `chrome://extensions`의 **StackQueue 웹 탭 감지 → 새로고침**으로 최신 파일을 적용하고, 열려 있는 사무실과 AI 탭도 새로고침합니다.
+1. [감지 확장프로그램](Detection.md)을 설치합니다. 저장소를 업데이트했다면 버전 번호가 같아도 `chrome://extensions`의 **StackQueue 웹 탭 감지 → 새로고침**으로 최신 파일을 적용하고, 열려 있는 사무실과 AI 탭도 새로고침합니다.
 2. 보관할 ChatGPT·Claude·Gemini·Meta AI **대화 탭**에서 확장 버튼을 엽니다.
 3. **현재 대화 보관 켜기**를 누릅니다. 새 대화·홈페이지는 저장된 대화 주소가 생긴 뒤 선택합니다.
 4. 확장을 설치한 PC에서 `http://localhost:8080` 사무실의 **자료 검색 → 웹 보관 켜기**를 누릅니다. 원격 IP·호스트 주소에서는 현재 확장의 자동 수집을 지원하지 않습니다. 아래 직접 보관과 기존 자료 검색을 사용할 수 있습니다.
@@ -54,4 +54,6 @@ Codex는 `CODEX_HOME` 또는 기본 `.codex`, Claude Code는 `CLAUDE_CONFIG_DIR`
 
 검색 사본은 Docker의 `office-data` 볼륨에 있는 `session-search.sqlite`에 저장합니다. CLI 연결기 사본은 호스트의 `data/bridge/search-history`에 있습니다. 검색어·본문을 로그, 일반 상태 API, 업무 인계, Git, Docker 이미지, 공개 Wiki에 넣지 않습니다. PC 간 자동 동기화·외부 전송도 하지 않습니다.
 
-[CLI 연결](https://github.com/parkhw328/wook-home/wiki/CLI) · [웹 감지](https://github.com/parkhw328/wook-home/wiki/Detection) · [사무실 사용법](https://github.com/parkhw328/wook-home/wiki/UI)
+[CLI 연결](CLI.md) · [웹 감지](Detection.md) · [사무실 사용법](UI.md)
+
+검색 결과에는 서비스 이름과 작은 **ID** 표시를 사용합니다. 결과에 마우스를 올리거나 키보드 초점을 맞추면 전체 세션 ID가 보입니다. 터치에서는 보관 대화를 연 뒤 **ID** 버튼을 누르세요.
