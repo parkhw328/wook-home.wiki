@@ -3,6 +3,8 @@
 - [설치·설정·문제 해결](https://github.com/parkhw328/wook-home/wiki/Home)
 - [Linux 실행·CLI·웹 감지](https://github.com/parkhw328/wook-home/wiki/Linux)
 - [빠른 사무실 사용 안내](https://github.com/parkhw328/wook-home/wiki/OfficeGuide)
+- [관리자 로그인·비밀번호](https://github.com/parkhw328/wook-home/wiki/Login)
+- [프로젝트 층·작업 히스토리](https://github.com/parkhw328/wook-home/wiki/Projects)
 - [화면 사용법](https://github.com/parkhw328/wook-home/wiki/UI)
 - [기존 Codex 연결](https://github.com/parkhw328/wook-home/wiki/CLI)
 - [직원 모델·추론 강도·작업 지시](https://github.com/parkhw328/wook-home/wiki/Models)
